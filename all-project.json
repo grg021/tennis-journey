@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2026-05-13T01:10:39.011Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "study https://www.linkedin.com/pulse/how-i-built-weekly-ai-coaching-practice-claude-code-george-thomas-q432e/ and help me build the reflection system knowing that we already have claude-mem setup"
+  },
+  {
+    "timestamp": "2026-05-13T01:14:35.016Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "lets read from claude-mem however is it possible to setup a claude code routine to export the claude-mem and commit it to the git repo?"
+  },
+  {
+    "timestamp": "2026-05-13T01:15:39.129Z",
+    "date": "2026-05-13",
+    "sessionId": "c07f13b0-ebbb-466f-a8d3-b8c4fac53e62",
+    "text": "given project context, write the readme for this project"
+  },
+  {
+    "timestamp": "2026-05-13T01:19:22.387Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "let's go with B"
+  },
+  {
+    "timestamp": "2026-05-13T01:19:49.619Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "yep"
+  },
+  {
+    "timestamp": "2026-05-13T01:20:18.370Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "lgtm"
+  },
+  {
+    "timestamp": "2026-05-13T01:20:33.425Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "lgtm"
+  },
+  {
+    "timestamp": "2026-05-13T01:22:06.562Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "actually remove the cron and export claude mem from the plan. will do this separately"
+  },
+  {
+    "timestamp": "2026-05-13T01:22:14.630Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "actually remove the cron and export claude mem from the plan. will do this separately. just focus on the reflect command"
+  },
+  {
+    "timestamp": "2026-05-13T01:23:02.981Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "lgtm"
+  },
+  {
+    "timestamp": "2026-05-13T01:26:23.743Z",
+    "date": "2026-05-13",
+    "sessionId": "3c988589-0bba-4685-a198-7f940746d366",
+    "text": "subagent-driven"
+  },
+  {
+    "timestamp": "2026-05-13T01:38:01.228Z",
+    "date": "2026-05-13",
+    "sessionId": "c07f13b0-ebbb-466f-a8d3-b8c4fac53e62",
+    "text": "*[main][~/Documents/tennis-journey]$ npx tsx scripts/export-memories.ts \"\" all-project.json --project=tennis-journey\n\nnode:internal/modules/run_main:104\n    triggerUncaughtException(\n    ^\nError [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/ghermo/Documents/tennis-journey/scripts/export-memories.ts' imported from /Users/ghermo/Documents/tennis-journey/\n    at finalizeResolution (node:internal/modules/esm/resolve:275:11)\n    at moduleResolve (node:internal/modules/esm/resolve:860:10)\n    at defaultResolve (node:internal/modules/esm/resolve:984:11)\n    at nextResolve (node:internal/modules/esm/hooks:748:28)\n    at resolveBase (file:///Users/ghermo/.npm/_npx/fd45a72a545557e9/node_modules/tsx/dist/esm/index.mjs?1778636265290:2:3744)\n    at resolveDirectory (file:///Users/ghermo/.npm/_npx/fd45a72a545557e9/node_modules/tsx/dist/esm/index.mjs?1778636265290:2:4243)\n    at resolveTsPaths (file:///Users/ghermo/.npm/_npx/fd45a72a545557e9/node_modules/tsx/dist/esm/index.mjs?1778636265290:2:4984)\n    at resolve (file:///Users/ghermo/.npm/_npx/fd45a72a545557e9/node_modules/tsx/dist/esm/index.mjs?1778636265290:2:5361)\n    at nextResolve (node:internal/modules/esm/hooks:748:28)\n    at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {\n  code: 'ERR_MODULE_NOT_FOUND',\n  url: 'file:///Users/ghermo/Documents/tennis-journey/scripts/export-memories.ts'\n}\n\nNode.js v23.5.0\n*[main][~/Documents/tennis-journey]$"
+  }
+]
