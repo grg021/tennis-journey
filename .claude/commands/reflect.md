@@ -51,7 +51,7 @@ For any result IDs returned, call `mcp__plugin_claude-mem_mcp-search__get_observ
 Run:
 
 ```bash
-ls reflections/2026/coach-notes-*.md 2>/dev/null | sort | tail -1
+ls reflections/*/coach-notes-*.md 2>/dev/null | sort | tail -1
 ```
 
 If a file is returned, read it. Note any unresolved items or threads that were explicitly called out. If no file exists, skip this step.
